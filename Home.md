@@ -2,7 +2,7 @@
 
 > It's dangerous to go alone!
 > Take this.
-> – [Unnamed old man][!1]
+> – [Unnamed old man][1]
 
 The docs need a TON of work!
 Please ask on irc, forum.ultra-star.de or the issue tracker
